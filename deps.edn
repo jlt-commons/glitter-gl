@@ -26,7 +26,7 @@
  ;; source rather than inferring it from JVM tools.deps.
  :deps {io.github.jlt-commons/glitter
         {:git/url "https://github.com/jlt-commons/glitter"
-         :git/sha "482642fd3c9671b05f0ffaa2ef47420b1a92553b"}}
+         :git/tag "v0.1.0" :git/sha "91d5c4144885ec7a9417a198f779cc5ea96823f5"}}
 
  ;; OpenGL via the host. On macOS OpenGL ships as a framework; on Linux it's the
  ;; libGL shared object (mesa or the vendor driver). Chez's dlopen default search
